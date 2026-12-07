@@ -43,4 +43,5 @@ Vite, TypeScript, HTML Canvas 2D, Vitest
 - Fixed network map
 
 ## Live demo
-Add your Vercel link here
+https://how-data-travels-nine.vercel.app/
+
