@@ -1,36 +1,42 @@
 # How Data Travels: A Live Network Simulator
 
-An interactive, local-only network packet simulation for a school tech fair.
+An interactive visual simulation that shows how data moves across a network, and what happens when the network changes.
 
-## Setup & Run
+Send a text, a pixel-art photo, a short video, or a live webcam photo across a 9-node network. Watch it break into packets, travel, reroute, get stuck, and rebuild at the destination.
 
-```bash
+**Simulation only.** No real data is sent, and your network is never touched. Webcam photos stay in memory and are never saved or uploaded.
+
+## Features
+- Four payloads: text, photo, video, live webcam photo
+- Pixel-by-pixel packets that carry real pixels or letters
+- Live rebuild screen with missing packets shown as gaps
+- Click any link to set Fast, Normal, Slow, or Off
+- Dijkstra routing with automatic rerouting
+- Packet queues, loss, and out-of-order reassembly
+- Scenarios: Storm, Rush Hour, Normal Day
+- Reduce Motion, Pause, keyboard controls, auto-reset for fairs
+
+## Run locally
 npm install
 npm run dev
-```
 
-Build for production:
-
-```bash
-npm run build
-```
-
-Run tests:
-
-```bash
+## Test and build
 npm test
-```
+npm run build
 
 ## Controls
+- S: send
+- R: reset
+- C: capture photo
+- Tab, Enter, Space: navigate and select
 
-- **Click a link** (or focus the map with `Tab`, select with Arrow keys, press `Enter`/`Space`) to cycle: **Fast (0.5×)** → **Normal (1×)** → **Slow (3×)** → **Off (Cut)**.
-- **Payloads**: **TEXT** (Short / Medium / Long or custom up to 60 chars), **PHOTO** (4 built-in 24×24 pixel-art images), **VIDEO** (6-frame 16×16 animations), **LIVE PHOTO** (webcam capture with `C` or image upload, pixelated in-memory to 16×16 / 32×32 / 48×48).
-- **Send / Try Again** (`S`), **Pause / Resume**, **Reset** (`R`).
-- **Scenarios**: **Storm** (cuts 2 random links), **Rush Hour** (slows 3 random links), **Normal Day** (resets all links).
-- **Modes**: **Follow Packet** (zoom-tracks a packet), **Race Mode** (Normal vs Edited side-by-side), **Speed** (`0.25x` / `1x` / `2x`).
-- **Reduce Motion**: disables pulsing/peeling animations (also respects `prefers-reduced-motion`).
+## Tech
+Vite, TypeScript, HTML Canvas 2D, Vitest
 
 ## Limitations
+- A simplified model, not real internet routing
+- Times shown are simulated
+- Fixed network map
 
-- Purely a local visual simulation; no real network traffic, storage, backend, or user accounts.
-- Auto-resets to the Welcome screen after 60 seconds of inactivity (Fair Mode).
+## Live demo
+Add your Vercel link here
