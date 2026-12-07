@@ -17,12 +17,16 @@ Send a text, a pixel-art photo, a short video, or a live webcam photo across a 9
 - Reduce Motion, Pause, keyboard controls, auto-reset for fairs
 
 ## Run locally
+```
 npm install
 npm run dev
+```
 
 ## Test and build
+```
 npm test
 npm run build
+```
 
 ## Controls
 - S: send
